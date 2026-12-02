@@ -61,9 +61,9 @@ const RUANGAN = {
     folder: "halaman/edukasi/",
     menu: [
       ["index.html", "Beranda"],
+      ["identifikasi-pasien.html", "Identifikasi pasien"],
       ["cuci-tangan.html", "Cuci tangan"],
       ["pencegahan-infeksi.html", "Pencegahan infeksi"],
-      ["identifikasi-pasien.html", "Identifikasi pasien"],
       ["pencegahan-jatuh.html", "Pencegahan jatuh"],
       ["manajemen-nyeri.html", "Manajemen nyeri"],
       ["pulang.html", "Pulang dengan aman"],
