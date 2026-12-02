@@ -1129,3 +1129,9 @@ main [id] { scroll-margin-top: 96px; }
 .kapan-col.hangat .pill { background: #c2410c; }
 @media print { .poster-card { position: static; break-inside: avoid; } .poster-card figcaption, .chips-nav { display: none; } }
 .kapan-col .pill { padding: 5px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+.ritme { display: grid; grid-template-columns: 1fr .8fr 1.2fr; gap: 10px; }
+.ritme > div { background: #6d3fc0; color: #fff; border-radius: 10px; padding: 16px 18px; text-align: center; }
+.ritme > div.tahan { background: var(--dark); }
+.ritme strong { display: block; font-family: var(--serif); font-size: 1.9rem; font-weight: 600; color: #ffe68f; line-height: 1.1; }
+.ritme span { display: block; font-size: 14.5px; margin-top: 4px; }
+@media (max-width: 560px) { .ritme { grid-template-columns: 1fr; } }

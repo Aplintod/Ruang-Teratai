@@ -390,7 +390,7 @@ const CARI = [
   ["Edukasi pasien", "Semua topik edukasi untuk pasien dan keluarga", "halaman/edukasi/index.html", "edukasi belajar informasi kesehatan poster"],
   ["Cuci tangan", "Kapan dan 6 langkah mencuci tangan", "halaman/edukasi/cuci-tangan.html", "cuci tangan hand rub sabun kebersihan langkah"],
   ["Pencegahan infeksi", "Cuci tangan, masker, etika batuk, dan kebersihan", "halaman/edukasi/pencegahan-infeksi.html", "infeksi batuk masker kuman bersin"],
-  ["Manajemen nyeri", "Relaksasi napas dalam, kompres dingin, kompres hangat", "halaman/edukasi/manajemen-nyeri.html", "nyeri sakit relaksasi napas kompres dingin hangat poster"],
+  ["Manajemen nyeri", "Relaksasi napas, kompres dingin & hangat, latihan pernapasan", "halaman/edukasi/manajemen-nyeri.html", "nyeri sakit relaksasi napas kompres dingin hangat latihan pernapasan sesak paru poster"],
   ["Pulang dengan aman", "Persiapan pulang: obat, jadwal kontrol, dokumen", "halaman/edukasi/pulang.html", "pulang obat kontrol resep dokumen"],
   ["Tanda bahaya", "Kapan harus segera ke IGD setelah pulang", "halaman/edukasi/pulang.html#tanda-bahaya", "bahaya igd darurat demam sesak"],
   ["Hak & kewajiban pasien", "Menurut UU Nomor 17 Tahun 2023", "halaman/hak-kewajiban.html", "hak kewajiban pasien undang-undang"],

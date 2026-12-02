@@ -15,7 +15,7 @@ Foto akan **terpasang otomatis** kalau disimpan dengan nama dan folder yang pers
 
 ## Poster edukasi → `assets/img/edukasi/poster/`
 
-Sudah ada: `relaksasi-napas-dalam.webp`, `kompres-dingin.webp`, `kompres-hangat.webp` (1414×2000 px). Poster baru: simpan di folder ini, lalu tambahkan ke halaman yang sesuai (minta bantuan Claude Code).
+Sudah ada: `relaksasi-napas-dalam.webp`, `kompres-dingin.webp`, `kompres-hangat.webp`, `latihan-pernapasan.webp` (1414×2000 px). Poster baru: simpan di folder ini, lalu tambahkan ke halaman yang sesuai (minta bantuan Claude Code).
 
 ## Foto Ruang Teratai → `assets/img/teratai/`
 
