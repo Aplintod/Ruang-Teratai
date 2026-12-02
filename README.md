@@ -12,10 +12,12 @@ Situs statis (HTML, CSS, JavaScript biasa) berisi informasi untuk pasien dan kel
 │   ├── profil.html             Profil RS: visi, misi, nilai, sejarah, layanan unggulan, kontak
 │   ├── ruangan.html            Pilih ruangan (Teratai aktif, ruangan lain "segera hadir")
 │   ├── edukasi/                Edukasi (punya sub-menu sendiri)
-│   │   ├── index.html             Beranda edukasi: 4 topik + galeri poster
+│   │   ├── index.html             Beranda edukasi: 6 topik
+│   │   ├── identifikasi-pasien.html  Gelang identitas, stiker risiko, kapan dicek
 │   │   ├── cuci-tangan.html       Kapan & 6 langkah cuci tangan (ilustrasi WHO)
 │   │   ├── pencegahan-infeksi.html  Cuci tangan, masker, etika batuk, kebersihan
-│   │   ├── manajemen-nyeri.html   Relaksasi napas dalam, kompres dingin & hangat + poster
+│   │   ├── pencegahan-jatuh.html  Siapa yang berisiko, tips, cara bangun dengan aman
+│   │   ├── manajemen-nyeri.html   Relaksasi, kompres dingin & hangat, latihan pernapasan + poster
 │   │   └── pulang.html            Pulang dengan aman: persiapan pulang & tanda bahaya
 │   ├── hak-kewajiban.html      Hak & kewajiban pasien (UU 17/2023)
 │   ├── review.html             Formulir review situs (bintang, skala 1–5, saran) → Google Sheets
@@ -63,7 +65,7 @@ Link menu dan foto diatur otomatis oleh `main.js`, jadi tetap benar dari folder 
 
 ## Desain
 
-- Huruf: **Newsreader** (judul, serif yang mudah dibaca) dan **Geist** (teks), dari Google Fonts.
+- Huruf: **Newsreader** (judul, serif yang mudah dibaca) dan **Geist** (teks), disimpan sendiri di `assets/fonts/` (tanpa Google Fonts).
 - Warna mengikuti logo RSUD AWS: biru `#0c54cc`, biru tua `#0b3478`, hijau `#00843a`, hijau-kuning `#b7d433`, kuning `#f4c623`, dan putih. Semua ada di `:root` paling atas `assets/css/style.css`.
 - Ilustrasi garis ada di `assets/js/main.js` (konstanta `SPRITE`), dipakai dengan `<svg class="ill"><use href="#nama"/></svg>`.
 - Tombol **Aa** di header memperbesar tampilan (3 tingkat) dan pilihannya diingat browser.
