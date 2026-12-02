@@ -1135,3 +1135,23 @@ main [id] { scroll-margin-top: 96px; }
 .ritme strong { font-family: var(--serif); font-size: clamp(2rem, 3.4vw, 2.6rem); font-weight: 450; line-height: 1; letter-spacing: -.01em; }
 .ritme span { font-size: 15px; line-height: 1.4; color: rgba(255, 255, 255, .92); }
 @media (max-width: 560px) { .ritme { grid-template-columns: 1fr; } .ritme > div { flex-direction: row; justify-content: flex-start; gap: 16px; text-align: left; padding: 16px 18px; } .ritme strong { min-width: 4.2em; } }
+
+/* v8: identifikasi pasien & pencegahan jatuh */
+.edu-cards { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .edu-cards { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .edu-cards { grid-template-columns: 1fr; } }
+.flow.flow-4 { grid-template-columns: repeat(4, 1fr); }
+.flow.flow-4::before { right: 22%; }
+@media (max-width: 860px) { .flow.flow-4 { grid-template-columns: 1fr; } }
+.band-wrap { margin: 0; }
+.band-wrap .band { width: 100%; height: auto; display: block; }
+.band-wrap figcaption { margin-top: 8px; text-align: center; }
+.sticker { border: 1px solid var(--line-strong); border-radius: 10px; padding: 22px; background: var(--paper); display: grid; gap: 12px; align-content: start; }
+.sticker p { margin: 0; color: var(--ink-2); }
+.sticker .link { justify-self: start; }
+.sticker-tag { display: inline-flex; align-items: center; gap: 10px; justify-self: start; padding: 8px 16px 8px 10px; border-radius: 999px; font-weight: 700; font-size: 16px; }
+.sticker-tag .ill { width: 26px; height: 26px; }
+.sticker-tag.kuning { background: var(--yellow); color: var(--ink); }
+.sticker-tag.merah { background: #c62828; color: #fff; }
+.kapan-col.lakukan .pill { background: var(--blue); }
+.kapan-col.hindari .pill { background: #c62828; }

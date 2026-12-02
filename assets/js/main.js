@@ -63,6 +63,8 @@ const RUANGAN = {
       ["index.html", "Beranda"],
       ["cuci-tangan.html", "Cuci tangan"],
       ["pencegahan-infeksi.html", "Pencegahan infeksi"],
+      ["identifikasi-pasien.html", "Identifikasi pasien"],
+      ["pencegahan-jatuh.html", "Pencegahan jatuh"],
       ["manajemen-nyeri.html", "Manajemen nyeri"],
       ["pulang.html", "Pulang dengan aman"],
     ],
@@ -110,6 +112,13 @@ const SPRITE = `<svg xmlns="http://www.w3.org/2000/svg" style="display:none" ari
 <symbol id="hand" viewBox="0 0 64 64"><path d="M22 34V14a4 4 0 0 1 8 0v16M30 30V10a4 4 0 0 1 8 0v20M38 30V14a4 4 0 0 1 8 0v22c0 12-7 20-17 20-7 0-11-4-15-10l-6-10a4 4 0 0 1 7-4l5 7"/></symbol>
 <symbol id="building" viewBox="0 0 64 64"><path d="M10 56V20l22-10 22 10v36M6 56h52M26 56V42h12v14M32 20v10M27 25h10M18 30h4M42 30h4M18 40h4M42 40h4"/></symbol>
 <symbol id="star" viewBox="0 0 64 64"><path d="m32 8 7 15 16 2-12 11 3 16-14-8-14 8 3-16L9 25l16-2Z"/></symbol>
+<symbol id="gelang" viewBox="0 0 64 64"><path d="M14 22c0-6 8-10 18-10s18 4 18 10v20c0 6-8 10-18 10s-18-4-18-10Z"/><path d="M14 30c0 6 8 10 18 10s18-4 18-10"/><rect x="24" y="30" width="16" height="10" rx="2"/></symbol>
+<symbol id="lamp" viewBox="0 0 64 64"><path d="M32 8a16 16 0 0 0-9 29c2 2 3 4 3 7h12c0-3 1-5 3-7A16 16 0 0 0 32 8ZM26 50h12M28 56h8"/><path d="M8 26h4M52 26h4M14 12l3 3M50 12l-3 3"/></symbol>
+<symbol id="shoe" viewBox="0 0 64 64"><path d="M8 42V22h12l4 8c6 2 14 3 22 4 6 1 10 4 10 8v4H8Z"/><path d="M8 50h48M14 50v-4M24 50v-4M34 50v-4M44 50v-4"/></symbol>
+<symbol id="walk" viewBox="0 0 64 64"><circle cx="34" cy="10" r="5"/><path d="M30 20l-8 10 6 4M30 20l6 14 8 4M36 34l-6 12-6 10M36 34l4 10 2 12M30 20l8-2 8 8"/></symbol>
+<symbol id="lock" viewBox="0 0 64 64"><circle cx="22" cy="40" r="12"/><circle cx="22" cy="40" r="3"/><path d="M22 28V10h14"/><rect x="38" y="34" width="18" height="16" rx="2"/><path d="M42 34v-5a5 5 0 0 1 10 0v5"/></symbol>
+<symbol id="alert" viewBox="0 0 64 64"><path d="M32 8 4 56h56Z"/><path d="M32 26v14M32 47v1"/></symbol>
+<symbol id="ask" viewBox="0 0 64 64"><path d="M10 14h44v28H30l-12 10V42h-8z"/><path d="M27 23a5 5 0 1 1 6 5c-1 1-1 2-1 3M32 36v1"/></symbol>
 <symbol id="arrow" viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5"/></symbol>
 </svg>`;
 
@@ -390,6 +399,8 @@ const CARI = [
   ["Edukasi pasien", "Semua topik edukasi untuk pasien dan keluarga", "halaman/edukasi/index.html", "edukasi belajar informasi kesehatan poster"],
   ["Cuci tangan", "Kapan dan 6 langkah mencuci tangan", "halaman/edukasi/cuci-tangan.html", "cuci tangan hand rub sabun kebersihan langkah"],
   ["Pencegahan infeksi", "Cuci tangan, masker, etika batuk, dan kebersihan", "halaman/edukasi/pencegahan-infeksi.html", "infeksi batuk masker kuman bersin"],
+  ["Identifikasi pasien", "Gelang identitas, nama lengkap dan tanggal lahir, stiker penanda", "halaman/edukasi/identifikasi-pasien.html", "identitas identifikasi gelang nama tanggal lahir stiker alergi salah pasien"],
+  ["Pencegahan jatuh", "Cara mencegah pasien jatuh selama dirawat", "halaman/edukasi/pencegahan-jatuh.html", "jatuh risiko jatuh pengaman tempat tidur alas kaki anak lansia pusing"],
   ["Manajemen nyeri", "Relaksasi napas, kompres dingin & hangat, latihan pernapasan", "halaman/edukasi/manajemen-nyeri.html", "nyeri sakit relaksasi napas kompres dingin hangat latihan pernapasan sesak paru poster"],
   ["Pulang dengan aman", "Persiapan pulang: obat, jadwal kontrol, dokumen", "halaman/edukasi/pulang.html", "pulang obat kontrol resep dokumen"],
   ["Tanda bahaya", "Kapan harus segera ke IGD setelah pulang", "halaman/edukasi/pulang.html#tanda-bahaya", "bahaya igd darurat demam sesak"],
