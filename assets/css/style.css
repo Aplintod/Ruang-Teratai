@@ -1129,9 +1129,9 @@ main [id] { scroll-margin-top: 96px; }
 .kapan-col.hangat .pill { background: #c2410c; }
 @media print { .poster-card { position: static; break-inside: avoid; } .poster-card figcaption, .chips-nav { display: none; } }
 .kapan-col .pill { padding: 5px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; }
-.ritme { display: grid; grid-template-columns: 1fr .8fr 1.2fr; gap: 10px; }
-.ritme > div { background: #6d3fc0; color: #fff; border-radius: 10px; padding: 16px 18px; text-align: center; }
+.ritme { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.ritme > div { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 8px; text-align: center; padding: 22px 16px; border-radius: 10px; background: var(--blue); color: #fff; }
 .ritme > div.tahan { background: var(--dark); }
-.ritme strong { display: block; font-family: var(--serif); font-size: 1.9rem; font-weight: 600; color: #ffe68f; line-height: 1.1; }
-.ritme span { display: block; font-size: 14.5px; margin-top: 4px; }
-@media (max-width: 560px) { .ritme { grid-template-columns: 1fr; } }
+.ritme strong { font-family: var(--serif); font-size: clamp(2rem, 3.4vw, 2.6rem); font-weight: 450; line-height: 1; letter-spacing: -.01em; }
+.ritme span { font-size: 15px; line-height: 1.4; color: rgba(255, 255, 255, .92); }
+@media (max-width: 560px) { .ritme { grid-template-columns: 1fr; } .ritme > div { flex-direction: row; justify-content: flex-start; gap: 16px; text-align: left; padding: 16px 18px; } .ritme strong { min-width: 4.2em; } }
