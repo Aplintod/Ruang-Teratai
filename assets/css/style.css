@@ -1155,3 +1155,6 @@ main [id] { scroll-margin-top: 96px; }
 .sticker-tag.merah { background: #c62828; color: #fff; }
 .kapan-col.lakukan .pill { background: var(--blue); }
 .kapan-col.hindari .pill { background: #c62828; }
+.band-wrap .band-item + .band-item { margin-top: 18px; }
+.band-ket { display: flex; align-items: center; justify-content: center; gap: 0 .3em; margin-top: 6px; font-size: 15px; }
+.band-ket .dot { margin-right: 4px; width: 14px; height: 14px; border-radius: 50%; border: 2px solid; flex: none; }

@@ -401,7 +401,7 @@ const CARI = [
   ["Pencegahan infeksi", "Cuci tangan, masker, etika batuk, dan kebersihan", "halaman/edukasi/pencegahan-infeksi.html", "infeksi batuk masker kuman bersin"],
   ["Identifikasi pasien", "Gelang identitas, nama lengkap dan tanggal lahir, stiker penanda", "halaman/edukasi/identifikasi-pasien.html", "identitas identifikasi gelang nama tanggal lahir stiker alergi salah pasien"],
   ["Pencegahan jatuh", "Cara mencegah pasien jatuh selama dirawat", "halaman/edukasi/pencegahan-jatuh.html", "jatuh risiko jatuh pengaman tempat tidur alas kaki anak lansia pusing"],
-  ["Manajemen nyeri", "Relaksasi napas, kompres dingin & hangat, latihan pernapasan", "halaman/edukasi/manajemen-nyeri.html", "nyeri sakit relaksasi napas kompres dingin hangat latihan pernapasan sesak paru poster"],
+  ["Manajemen nyeri", "Kompres dingin & hangat, latihan pernapasan", "halaman/edukasi/manajemen-nyeri.html", "nyeri sakit napas kompres dingin hangat latihan pernapasan sesak paru poster"],
   ["Pulang dengan aman", "Persiapan pulang: obat, jadwal kontrol, dokumen", "halaman/edukasi/pulang.html", "pulang obat kontrol resep dokumen"],
   ["Tanda bahaya", "Kapan harus segera ke IGD setelah pulang", "halaman/edukasi/pulang.html#tanda-bahaya", "bahaya igd darurat demam sesak"],
   ["Hak & kewajiban pasien", "Menurut UU Nomor 17 Tahun 2023", "halaman/hak-kewajiban.html", "hak kewajiban pasien undang-undang"],

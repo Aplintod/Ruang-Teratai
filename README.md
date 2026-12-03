@@ -17,7 +17,7 @@ Situs statis (HTML, CSS, JavaScript biasa) berisi informasi untuk pasien dan kel
 │   │   ├── cuci-tangan.html       Kapan & 6 langkah cuci tangan (ilustrasi WHO)
 │   │   ├── pencegahan-infeksi.html  Cuci tangan, masker, etika batuk, kebersihan
 │   │   ├── pencegahan-jatuh.html  Siapa yang berisiko, tips, cara bangun dengan aman
-│   │   ├── manajemen-nyeri.html   Relaksasi, kompres dingin & hangat, latihan pernapasan + poster
+│   │   ├── manajemen-nyeri.html   Kompres dingin & hangat, latihan pernapasan + poster
 │   │   └── pulang.html            Pulang dengan aman: persiapan pulang & tanda bahaya
 │   ├── hak-kewajiban.html      Hak & kewajiban pasien (UU 17/2023)
 │   ├── review.html             Formulir review situs (bintang, skala 1–5, saran) → Google Sheets
