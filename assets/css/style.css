@@ -1158,3 +1158,5 @@ main [id] { scroll-margin-top: 96px; }
 .band-wrap .band-item + .band-item { margin-top: 18px; }
 .band-ket { display: flex; align-items: center; justify-content: center; gap: 0 .3em; margin-top: 6px; font-size: 15px; }
 .band-ket .dot { margin-right: 4px; width: 14px; height: 14px; border-radius: 50%; border: 2px solid; flex: none; }
+.sticker .stiker { width: 112px; height: 112px; display: block; }
+.sticker-tag.ungu { background: #6a46b0; color: #fff; }
